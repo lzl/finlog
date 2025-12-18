@@ -167,8 +167,8 @@ finlog/
 | `WEBHOOK_PORT` | ❌ | 8080 | Webhook 监听端口 |
 | `WEBHOOK_SECRET` | ❌ | - | Webhook 验证密钥 |
 | `DATA_DIR` | ❌ | data | 数据存储目录 |
-| `GEMINI_ROUTER_MODEL` | ❌ | gemini-2.0-flash-lite | 路由判断模型 |
-| `GEMINI_ANALYZER_MODEL` | ❌ | gemini-2.0-flash | 分析模型 |
+| `GEMINI_ROUTER_MODEL` | ❌ | gemini-2.5-flash-lite | 路由判断模型 |
+| `GEMINI_ANALYZER_MODEL` | ❌ | gemini-2.5-flash | 分析模型 |
 
 ## 📝 数据格式
 
@@ -180,7 +180,7 @@ finlog/
   "amount": 50.00,
   "currency": "CNY",
   "type": "expense",
-  "category": "餐饮",
+  "category": "Food",
   "description": "花了50元吃午饭",
   "created_at": "2024-01-15T12:30:00Z"
 }
